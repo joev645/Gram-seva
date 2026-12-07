@@ -8,7 +8,7 @@
 > **Live Application**: [https://edwinjoseph1501.github.io/Gram-seva/](https://edwinjoseph1501.github.io/Gram-seva/)  
 > **Target Audience**: Rural Indian Citizens, Gram Panchayats, Village Volunteers & Common Service Centers (CSCs).
 
----
+---MADE AS TEAM OF THREE---
 
 ## 📌 Problem Statement & Motivation
 
